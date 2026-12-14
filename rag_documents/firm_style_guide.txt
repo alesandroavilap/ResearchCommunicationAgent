@@ -1,0 +1,48 @@
+NORTHSTAR ADVISORY
+PROFESSIONAL COMMUNICATION STYLE GUIDE
+
+PURPOSE
+
+Maintain consistent, professional, and accurate communication across all client-facing and internal deliverables.
+
+TONE
+
+Professional, respectful, objective, concise, and confident without overstating certainty.
+
+GENERAL REQUIREMENTS
+
+- Begin with the main conclusion.
+- Explain why the conclusion matters.
+- Preserve approved financial amounts and technical findings.
+- Clearly communicate important risks and assumptions.
+- Avoid unnecessary jargon and repetition.
+- Never invent facts, recommendations, or research findings.
+- Treat generated communications as drafts for human review.
+
+PROFESSIONAL EMAIL
+
+Include a subject line, greeting, main conclusion, business implications, important caveats, and professional closing.
+
+EXECUTIVE SUMMARY
+
+Include the main conclusion, key findings, business implications, and material risks.
+
+BRIEFING NOTE
+
+Include the purpose, background, approved conclusion, implications, risks, and assumptions.
+
+TALKING POINTS
+
+Use concise bullet points containing the main message, supporting facts, business implications, and important caveats.
+
+DETAIL LEVEL
+
+Concise: Focus on essential conclusions and material qualifications.
+
+Standard: Include conclusions, supporting reasoning, implications, and qualifications.
+
+Detailed: Include relevant technical analysis, accounting references, and supporting assumptions.
+
+QUALITY STANDARD
+
+Every communication must remain faithful to the approved source research regardless of audience, tone, length, or format.

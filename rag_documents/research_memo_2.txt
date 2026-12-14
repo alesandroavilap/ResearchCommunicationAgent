@@ -1,0 +1,46 @@
+NORTHSTAR ADVISORY
+TECHNICAL RESEARCH MEMORANDUM
+
+Memo ID: RM002
+Subject: Accounting for Internal-Use Software Development Costs
+Status: Approved
+Classification: Fictional educational case
+
+BACKGROUND
+
+A company spends $500,000 developing an internal software platform.
+
+The expenditures consist of $100,000 in preliminary planning, $350,000 in application development, and $50,000 in employee training.
+
+TECHNICAL ANALYSIS
+
+For this educational scenario, assume the traditional stage-based accounting framework under ASC 350-40 applies.
+
+Preliminary project costs are generally expensed. Qualifying application development costs may be capitalized. Employee training costs are generally expensed as incurred.
+
+APPROVED CONCLUSIONS
+
+The company should capitalize $350,000 in qualifying application development costs.
+
+The remaining $150,000 should be recognized as an expense.
+
+Capitalized software costs should be amortized over the estimated useful life once the software is ready for its intended use.
+
+KEY RISKS AND CAVEATS
+
+- Only qualifying development costs may be capitalized.
+- Development costs must be properly documented.
+- Amortization begins when the software is ready for use.
+- Changes in project feasibility may require reassessment.
+
+ASSUMPTIONS
+
+The software is intended for internal use. All $350,000 of application development costs meet the applicable capitalization criteria. The traditional stage-based framework applies to the reporting period in this scenario.
+
+BUSINESS IMPLICATIONS
+
+Capitalization affects the timing of expense recognition and the reported value of company assets.
+
+FINAL APPROVED POSITION
+
+Capitalize qualifying development expenditures and expense preliminary planning and training costs, subject to the stated assumptions and caveats.

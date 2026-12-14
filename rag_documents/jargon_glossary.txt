@@ -1,0 +1,42 @@
+NORTHSTAR ADVISORY
+TECHNICAL JARGON GLOSSARY
+
+Revenue recognition: Recording income when it is earned.
+
+Deferred revenue: Money received for goods or services not yet delivered.
+
+Contract liability: An obligation to provide goods or services after receiving payment.
+
+Performance obligation: A promise to provide a good or service to a customer.
+
+Capitalization: Recording a qualifying cost as an asset instead of an immediate expense.
+
+Amortization: Spreading the cost of an intangible asset over its useful life.
+
+Useful life: The period during which an asset is expected to provide benefits.
+
+Expense recognition: Recording a cost in the financial statements.
+
+Materiality: The importance of information to a financial or business decision.
+
+Financial misstatement: Incorrect information in financial statements.
+
+Variable consideration: A payment amount that may change depending on future events.
+
+Contract modification: A change to an existing agreement.
+
+Impairment: A reduction in the recorded value of an asset.
+
+Accrual accounting: Recording financial activity when it occurs rather than only when cash changes hands.
+
+Caveat: An important condition or limitation.
+
+Assumption: A condition treated as true for the purpose of an analysis.
+
+ASC: Accounting Standards Codification, a collection of U.S. accounting standards.
+
+Qualifying expenditure: A cost that meets the applicable accounting requirements.
+
+IMPORTANT GUIDANCE
+
+Plain-language equivalents should be used when appropriate for the audience. Do not replace technical terminology when doing so would change the meaning or reduce necessary precision.

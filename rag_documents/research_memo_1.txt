@@ -1,0 +1,44 @@
+NORTHSTAR ADVISORY
+TECHNICAL RESEARCH MEMORANDUM
+
+Memo ID: RM001
+Subject: Revenue Recognition for Advance Customer Payments
+Status: Approved
+Classification: Fictional educational case
+
+BACKGROUND
+
+A software company receives $120,000 upfront from a customer for a twelve-month software subscription. The customer pays the full amount before the subscription period begins.
+
+TECHNICAL ANALYSIS
+
+Under ASC 606, revenue is recognized when or as an entity satisfies its performance obligations.
+
+For this scenario, the subscription represents a service provided continuously over twelve months. The upfront payment creates a contract liability because the company has not yet delivered the full service.
+
+APPROVED CONCLUSIONS
+
+The company should initially record the $120,000 as deferred revenue rather than immediate revenue.
+
+The company should recognize $10,000 in revenue each month over the twelve-month subscription period.
+
+Receiving cash does not automatically mean that revenue has been earned.
+
+KEY RISKS AND CAVEATS
+
+- The contract must be enforceable.
+- Services must be delivered evenly throughout the subscription period.
+- Contract modifications may change the revenue recognition schedule.
+- Refunds or early cancellations may require adjustments.
+
+ASSUMPTIONS
+
+The contract contains one performance obligation. There are no additional services, discounts, or variable payments.
+
+BUSINESS IMPLICATIONS
+
+The company must distinguish cash receipts from recognized revenue. Incorrect recognition could overstate revenue and misrepresent financial performance.
+
+FINAL APPROVED POSITION
+
+Recognize revenue over the subscription period as services are delivered, subject to the stated assumptions and caveats.

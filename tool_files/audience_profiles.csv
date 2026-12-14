@@ -1,0 +1,6 @@
+audience,tone,detail_level,target_grade,max_words,preferred_format
+Client,Professional and accessible,Standard,8,350,Professional Email
+CFO,Financial and professional,Detailed,12,500,Briefing Note
+Executive,Direct and business focused,Concise,10,250,Executive Summary
+Board of Directors,Formal and strategic,Concise,11,300,Executive Summary
+Technical Reviewer,Technical and precise,Detailed,16,700,Briefing Note

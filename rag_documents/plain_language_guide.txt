@@ -1,0 +1,41 @@
+NORTHSTAR ADVISORY
+PLAIN-LANGUAGE COMMUNICATION GUIDE
+
+PURPOSE
+
+Communicate complex technical research in language that the intended audience can understand without changing its original meaning.
+
+GENERAL GUIDELINES
+
+1. Lead with the most important conclusion.
+2. Use short and direct sentences.
+3. Prefer familiar words over technical terminology.
+4. Explain technical terms when they are necessary.
+5. Use active voice whenever possible.
+6. Organize information into short paragraphs or bullet points.
+7. Remove details that do not help the audience understand the conclusion.
+8. Explain the practical business implications.
+9. Preserve all material risks, assumptions, and limitations.
+10. Never introduce unsupported facts or conclusions.
+
+AUDIENCE ADAPTATION
+
+Clients: Use accessible language and explain practical implications.
+
+Executives: Prioritize conclusions, business impact, and decisions.
+
+CFOs: Emphasize financial implications, amounts, risks, and accounting treatment.
+
+Board of Directors: Emphasize strategic implications, oversight, and material risks.
+
+Technical Reviewers: Retain technical terminology, accounting references, assumptions, and supporting reasoning.
+
+ACCURACY REQUIREMENTS
+
+Simplification must never change an approved conclusion.
+
+Do not remove qualifications that affect the validity of the conclusion.
+
+Distinguish confirmed facts from assumptions and uncertainties.
+
+Do not present a conditional conclusion as an unconditional fact.
